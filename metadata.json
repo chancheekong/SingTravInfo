@@ -1,0 +1,6 @@
+{
+  "name": "SG Travel - Singapore Explorer & Transit Guide",
+  "description": "Comprehensive Singapore travel companion inspired by SG Travel: interactive MRT transit navigator, curated attractions, hawker food trail, live NEA weather radar, itinerary builder, and AI trip concierge.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
